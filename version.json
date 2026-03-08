@@ -1,0 +1,6 @@
+{
+  "aifa_version": "2024-03",
+  "aifa_date": "2024-03-01",
+  "aifa_csv_url": "https://raw.githubusercontent.com/TUO_USERNAME/aifa-data/main/aifa_farmaci.csv",
+  "release_notes": "Aggiornamento marzo 2024 - aggiunti nuovi farmaci AIC classe A e C"
+}
